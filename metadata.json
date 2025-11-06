@@ -1,0 +1,5 @@
+{
+  "name": "Generador de Casos de Negocio con Razonamiento Crítico",
+  "description": "Una aplicación web que genera dinámicamente casos de estudio de negocios, los analiza utilizando principios de razonamiento crítico y crea un cuestionario de evaluación para estudiantes.",
+  "requestFramePermissions": []
+}
